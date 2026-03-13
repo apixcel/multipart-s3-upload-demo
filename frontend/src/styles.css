@@ -1,0 +1,140 @@
+:root {
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  color: #122029;
+  background:
+    radial-gradient(circle at top, rgba(255, 209, 102, 0.45), transparent 32%),
+    linear-gradient(180deg, #f7f1de 0%, #ebf5f2 55%, #d8e7f0 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+a {
+  color: #0d5b8c;
+}
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 32px 16px;
+}
+
+.panel {
+  width: min(720px, 100%);
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(18, 32, 41, 0.08);
+  border-radius: 28px;
+  padding: 32px;
+  box-shadow: 0 24px 80px rgba(13, 91, 140, 0.12);
+  backdrop-filter: blur(10px);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  color: #0d5b8c;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  line-height: 0.95;
+}
+
+.lede {
+  margin: 16px 0 24px;
+  max-width: 58ch;
+  line-height: 1.6;
+}
+
+.picker {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.picker input {
+  padding: 14px;
+  border: 1px dashed #7ea8bd;
+  border-radius: 16px;
+  background: rgba(232, 244, 248, 0.75);
+}
+
+.meta {
+  display: grid;
+  gap: 8px;
+  padding: 16px;
+  border-radius: 18px;
+  background: rgba(18, 32, 41, 0.05);
+  margin-bottom: 20px;
+}
+
+.uploadButton {
+  border: 0;
+  border-radius: 999px;
+  padding: 14px 22px;
+  background: linear-gradient(135deg, #0d5b8c, #1b8f82);
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.uploadButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.progressShell {
+  margin-top: 24px;
+  width: 100%;
+  height: 14px;
+  background: rgba(18, 32, 41, 0.08);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progressBar {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ffb703, #1b8f82);
+  transition: width 0.2s ease;
+}
+
+.statusRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 12px;
+  font-size: 0.95rem;
+}
+
+.result {
+  margin-top: 24px;
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(18, 32, 41, 0.08);
+}
+
+@media (max-width: 640px) {
+  .panel {
+    padding: 24px;
+    border-radius: 22px;
+  }
+
+  .statusRow {
+    flex-direction: column;
+  }
+}
